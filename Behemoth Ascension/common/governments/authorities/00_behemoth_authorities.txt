@@ -1,0 +1,38 @@
+# common/governments/authorities/00_behemoth_authorities.txt
+        auth_symbiotic_intelligence = {
+	        selectable = { has_country_flag = is_behemoth_nomad_empire }
+	        rocket_science = yes
+	        is_gestalt = yes
+	
+	        country_modifier = {
+		        ship_behemoth_hull_mult = 1.00
+		        ship_behemoth_damage_mult = 0.50
+	        	ship_behemoth_component_slots_add = 4
+		        pop_growth_speed = 0.25
+	        }
+        }
+
+        auth_symbiotic_hyper_evolution = {
+	        selectable = {
+		        has_country_flag = is_behemoth_nomad_empire
+		        has_ascension_perk = ap_engineered_evolution
+	        }
+	        is_gestalt = yes
+	        country_modifier = {
+		        pop_growth_speed = 0.50
+		        biological_pop_assembly_speed = 0.30
+        	}
+        }
+
+        auth_symbiotic_transcendence = {
+	        selectable = {
+		        has_country_flag = is_behemoth_nomad_empire
+		        has_ascension_perk = ap_transcendence
+        	}
+	        is_gestalt = yes
+        	country_modifier = {
+	        	country_resource_society_research_mult = 0.30
+		        ship_behemoth_shields_mult = 0.25
+        	}
+        }
+    

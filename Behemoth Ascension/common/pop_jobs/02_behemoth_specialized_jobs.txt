@@ -1,0 +1,55 @@
+# common/pop_jobs/02_behemoth_specialized_jobs.txt
+        job_behemoth_specialized_energy_drone = {
+	        category = drone
+	        stratum = stem_cell_strum
+	        condition = { has_is_behemoth_organism_planet_flag = yes }
+	        building_icon = job_technician
+	
+	        possible = {
+		        is_automated_drone = no
+		        has_trait = trait_symbiotic_organism
+	        }
+	
+	        resources = {
+		        category = planet_pop_jobs
+		        upkeep = {
+			        food = 2
+			        minerals = 1
+		        }
+		        produces = {
+			        alloys = 4
+		        }
+	        }
+
+	        weight = {
+		        weight = 200 
+	        }
+        }
+
+        myocyte_cell_job = {
+	        category = drone
+	        condition = { has_is_behemoth_organism_planet_flag = yes }
+	        building_icon = job_foundryman
+	
+	        possible = {
+		        is_automated_drone = no
+		        is_enslaved = no
+		        has_trait = trait_symbiotic_organism
+	        }
+	
+	        resources = {
+		        category = planet_pop_jobs
+		        upkeep = {
+			        food = 1.5
+			        minerals = 2
+		        }
+		        produces = {
+			        alloys = 3
+		        }
+	        }
+
+	        weight = {
+		        weight = 10
+	        }
+        }
+    

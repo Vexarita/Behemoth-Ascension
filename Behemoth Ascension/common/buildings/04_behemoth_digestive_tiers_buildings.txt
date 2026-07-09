@@ -1,0 +1,83 @@
+# common/buildings/04_behemoth_digestive_tiers_buildings.txt
+
+building_behemoth_digestive_tract_t1 = {
+	base_buildtime = 240
+	size = 1
+	planet_unique = no
+	potential = { has_is_behemoth_organism_planet_flag = yes }
+	allow = { has_building = building_capital_1 }
+	resources = {
+		category = buildings
+		cost = { food = 400 wilderness_biomass = 20 }
+		upkeep = { energy = 2 }
+	}
+	planned_modifier = {
+		always = { job_behemoth_lysocyte_add = 1 }
+	}
+}
+
+building_behemoth_digestive_tract_t2 = {
+	base_buildtime = 300
+	size = 1
+	planet_unique = no
+	upgrades = { building_behemoth_digestive_tract_t3 }
+	potential = { has_is_behemoth_organism_planet_flag = yes }
+	allow = { has_building = building_capital_2 }
+	resources = {
+		category = buildings
+		cost = { food = 800 wilderness_biomass = 40 }
+		upkeep = { energy = 4 }
+	}
+	planned_modifier = {
+		always = { job_behemoth_lysocyte_add = 2 }
+	}
+}
+
+building_behemoth_digestive_tract_t3 = {
+	base_buildtime = 360
+	size = 1
+	planet_unique = yes
+	upgrades = { building_behemoth_digestive_tract_t4 }
+	potential = { has_is_behemoth_organism_planet_flag = yes }
+	allow = { has_building = building_capital_3 }
+	resources = {
+		category = buildings
+		cost = { food = 1200 wilderness_biomass = 70 }
+		upkeep = { energy = 6 }
+	}
+	inline_modifier = { job_behemoth_lysocyte_food_produces_add = 2 }
+}
+
+building_behemoth_digestive_tract_t4 = {
+	base_buildtime = 480
+	size = 1
+	planet_unique = yes
+	upgrades = { building_behemoth_digestive_tract_t5 }
+	potential = { has_is_behemoth_organism_planet_flag = yes planet_size = 25 }
+	allow = { has_building = building_capital_4 }
+	resources = {
+		category = buildings
+		cost = { food = 2500 wilderness_biomass = 150 alloys = 200 }
+		upkeep = { energy = 10 }
+	}
+	inline_modifier = { job_behemoth_lysocyte_food_produces_add = 4 }
+	planet_modifier = { pop_assembly_speed = 0.15 }
+}
+
+building_behemoth_digestive_tract_t5 = {
+	base_buildtime = 600
+	size = 1
+	planet_unique = yes
+	potential = { has_is_behemoth_organism_planet_flag = yes planet_size = 25 has_planet_flag = behemoth_is_capital }
+	allow = { has_building = building_capital_5 }
+	resources = {
+		category = buildings
+		cost = { food = 5000 wilderness_biomass = 300 alloys = 500 minor_artifacts = 50 }
+		upkeep = { energy = 20 zro = 1 }
+	}
+	inline_modifier = {
+		job_behemoth_lysocyte_food_produces_add = 8
+		job_behemoth_lysocyte_society_research_produces_add = 3
+	}
+	planet_modifier = { pop_assembly_speed = 0.30 }
+}

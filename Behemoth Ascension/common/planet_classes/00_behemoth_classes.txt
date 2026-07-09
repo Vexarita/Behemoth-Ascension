@@ -1,0 +1,18 @@
+# Clase planetaria oculta que representa el interior de la Arca Behemoth
+pc_behemoth_arkship = {
+	entity = "behemoth_arkship_planet_entity" # El render del planeta (usualmente invisible o una pequeña bio-esfera)
+	icon_frame = 31                            # Ícono en el UI (usamos uno orgánico o de crisis)
+	
+	climate = "boreal" # Clima base para cálculos menores de interfaz
+	
+	# Restricciones para que la IA y el jugador no la colonicen de forma normal
+	colonizable = no
+	is_space_station = yes 
+	
+	# Deshabilita mecánicas que romperían el motor en una nave móvil
+	can_be_modified = no
+	modifier = {
+		planet_max_districts_add = 12       # Tamaño interno inicial del Behemoth
+		pop_growth_speed_modifier = 0.15    # Crecimiento acelerado por bio-cámaras internas
+	}
+}

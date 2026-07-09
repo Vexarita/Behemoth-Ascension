@@ -1,0 +1,6 @@
+﻿l_spanish:
+ behemoth_nomad.1.name: "El Gran Éxodo Celular"
+ behemoth_nomad.1.desc: "Nuestros viejos mundos guardan un silencio absoluto. Al activar el protocolo de enlace, miles de miembros de nuestra civilización han caminado voluntariamente hacia las lagunas de asimilación líquida, desprendiéndose de sus cuerpos físicos."
+ behemoth_nomad_transformation_tooltip: "§R¡ADVERTENCIA DE EVACUACIÓN Y MUTACIÓN DE FLOTA!§!\n- §RSe descolonizarán todas tus colonias actuales.§! Tus ciudadanos se convertirán en §HBiomasa de Natura (§Iwilderness_biomass§!)§! a una tasa del §H1% (0.01) por Pop§!.\n- §MTodos tus Behemoths mutarán en Arcas Nómadas Biológicas equivalentes con capacidades de distritos reajustadas (6, 10, 15, 25).§!"
+ TOOLTIP_BEHEMOTH_CAPITAL_LOCKED: "La Consciencia Gestalt está fusionada de forma biológica irremplazable a los sistemas nerviosos de este Behemoth."
+ behemoth_mind_fusion_opinion_vassal: "Fusión Mental Completada"

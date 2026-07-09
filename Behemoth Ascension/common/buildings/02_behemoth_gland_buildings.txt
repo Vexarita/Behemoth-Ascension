@@ -1,0 +1,29 @@
+# common/buildings/02_behemoth_gland_buildings.txt
+        building_behemoth_gland_energy = {
+	        base_buildtime = 360
+        	size = 1
+	        planet_unique = yes
+        	potential = { has_is_behemoth_organism_planet_flag = yes }
+	
+        	resources = {
+	        	category = buildings
+		        cost = {
+		        	food = 800
+			        wilderness_biomass = 50
+		        }
+	        	upkeep = { energy = 4 }
+	        }
+	
+	        planet_modifier = {
+		        country_starbase_capacity_add = 1
+		        navy_size_add = 6
+	        }
+	        planned_modifier = {
+		        always = { job_behemoth_specialized_energy_drone_add = 2 }
+	        }
+	        triggered_system_modifier = {
+		        key = behemoth_aura_energy_specialization
+		        modifier = { ship_weapon_damage_energy_mult = 0.20 }
+	        }
+        }
+    

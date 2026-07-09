@@ -1,0 +1,16 @@
+﻿l_spanish:
+ SHIP_CLASS_BEHEMOTH: "Arca Nómada Behemoth"
+ SHIP_CLASS_BEHEMOTH_DESC: "Vastas megaestructuras orgánicas que sirven como hábitats vivientes. Estos seres colosales son el producto de la ascensión simbiótica, funcionando como mundos móviles capaces de albergar civilizaciones enteras dentro de sus estructuras celulares."
+ 
+ # Diseños de Arca Nómada Behemoth
+ DESIGN_NOMAD_BEHEMOTH_TIER_1: "Arca Primordial - Tier 1"
+ DESIGN_NOMAD_BEHEMOTH_TIER_1_DESC: "El arca behemoth nómada más pequeño, un organismo joven en las primeras etapas de metamorfosis. Con una superficie planetaria comparable a un mundo terrestre pequeño (Tamaño 6), sirve como plataforma experimental para simbiosis celular. A pesar de su escala modesta, demuestra los principios fundamentales de la ingeniería de megaestructuras conscientes."
+ 
+ DESIGN_NOMAD_BEHEMOTH_TIER_2: "Leviatán Adolescente - Tier 2"
+ DESIGN_NOMAD_BEHEMOTH_TIER_2_DESC: "Un arca behemoth nómada en maduración con mayor complejidad y capacidad. Su infraestructura celular se ha expandido para albergar una superficie planetaria (Tamaño 10), habilitando sistemas biológicos más sofisticados y mayor capacidad de población. El organismo muestra signos de desarrollo de funciones cognitivas semiautónomas."
+ 
+ DESIGN_NOMAD_BEHEMOTH_TIER_3: "Gran Leviatán - Tier 3"
+ DESIGN_NOMAD_BEHEMOTH_TIER_3_DESC: "Un arca behemoth nómada completamente desarrollado de proporciones inmensas. Su superficie planetaria (Tamaño 15) rivaliza con la de sistemas estelares completos, albergando ecosistemas interconectados complejos y apoyando poblaciones vastas. El organismo demuestra plena sensibilidad y actúa como insignia móvil de la civilización."
+ 
+ DESIGN_NOMAD_BEHEMOTH_TIER_4: "Leviatán Primordial - Tier 4"
+ DESIGN_NOMAD_BEHEMOTH_TIER_4_DESC: "El ápice de la evolución behemoth nómada - un mundo viviente colosal (Tamaño 25) de complejidad y escala sin precedentes. Esta megaestructura representa el culmen de la ascensión simbiótica, un cuerpo celestial autoconsciente que alberga miles de millones en sus cámaras celulares. El organismo funciona como asiento móvil del poder imperial."
