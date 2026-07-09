@@ -1,239 +1,124 @@
 # Behemoth Nomadic Ark Ship Sizes for Stellaris 4.4.5
 # Organic mega-structures that serve as mobile habitats
 
-# El chasis militar itinerante del Behemoth
-behemoth_arkship = {
-	max_count = 1
+#################################################################
+# PROGRESIÓN DE ARCAS BEHEMOTH (TIER 1 A TIER 4) - NOMADS HYBRID
+#################################################################
+
+# --- TIER 1: BEHEMOTH JUVENIL (Contraparte: Crucero Pesado) ---
+# Desbloqueado en los niveles iniciales de la senda de Crisis.
+behemoth_arkship_tier_1 = {
+	max_count = 5 # Permite tener varios juveniles patrullando
 	is_space_station = no
 	is_ship = yes
-	combat_type = juggernaut # Utiliza el comportamiento del Juggernaut para combates
+	combat_type = cruiser
 	
-	# COMPATIBILIDAD CON NÓMADAS: Flags para que el motor asocie la colonia
+	# Enlace de Arca Nómada
 	is_arkship = yes
-	custom_colony_class = pc_behemoth_arkship
+	custom_colony_class = pc_behemoth_arkship_t1 # Requiere su propia definición de planeta tamaño ~8
 	
-	size_multiplier = 40
-	fleet_slot_size = 32
+	# Tamaños idénticos al Behemoth oficial del juego base
+	size_multiplier = 10
+	fleet_slot_size = 80 # Tamaño de nave base oficial Tier 1
+	
 	section_slots = { "mid" = { locator = "main_body" } }
+	num_slots = { weapon = 2 utility = 4 aux = 1 }
 	
-	num_slots = {
-		weapon = 6
-		utility = 12
-		aux = 4
-	}
-	
-	# Modificadores de la nave física en el espacio
 	ship_modifier = {
-		ship_armor_mult = 0.50             # Alto blindaje orgánico
-		ship_shield_mult = -1.0            # No usa escudos tradicionales (es puramente biológico)
-		ship_weapon_damage_mult = 0.20
+		ship_hull_add = 4000
+		ship_armor_mult = 0.15
+		ship_shield_mult = -1.0 # Penalización biológica: Sin escudos en el vacío
+		ship_speed_mult = 0.20  # Más ágil por ser joven
 	}
 	
-	# Triggers de construcción basados en el Ascension Perk "Behemoth Fury" de tu mod
-	# BLOQUEO CRÍTICO: Impide que el jugador la cliquee en un astillero normal
-	is_valid = {
-		always = no # Nunca construible por métodos tradicionales de astillero
-	}
-	
-	# Condición oculta para que el motor reconozca que el imperio es elegible en los eventos
-	prerequisites = { "tech_behemoth_fury_protocol" } 
+	# BLOQUEO DE ASTILLERO: Solo nacen por el Huevo o eventos de crecimiento
+	is_valid = { always = no }
+	prerequisites = { "tech_behemoth_fury_protocol" }
 }
 
-
-behemoth_01 = {
-	visual_size = 20
-	combat_size = 100
+# --- TIER 2: BEHEMOTH ADULTO (Contraparte: Acorazado) ---
+# Desbloqueado al avanzar en la Senda de Crisis (Tier de Crisis 3)
+behemoth_arkship_tier_2 = {
+	max_count = 3
+	is_space_station = no
+	is_ship = yes
+	combat_type = battleship
 	
-	resources = {
-		category = ships
-		cost = { minerals = 0 }	# Organic growth, no mineral cost
-		upkeep = { food = 25 }
+	is_arkship = yes
+	custom_colony_class = pc_behemoth_arkship_t2 # Planeta interno expandido (Tamaño ~12)
+	
+	size_multiplier = 20
+	fleet_slot_size = 120 # Tamaño de nave base oficial Tier 2
+	
+	section_slots = { "mid" = { locator = "main_body" } }
+	num_slots = { weapon = 4 utility = 6 aux = 2 }
+	
+	ship_modifier = {
+		ship_hull_add = 8000
+		ship_armor_mult = 0.30
+		ship_shield_mult = -1.0
+		ship_weapon_damage_mult = 0.10
 	}
 	
-	build_block_radius = 2
-	max_districts = 7
-	
-	min_armor = 0
-	max_armor = 50000
-	armor_default = 40000
-	
-	min_hp = 0
-	max_hp = 250000
-	hp_default = 200000
-	
-	damage_taken_factor = 0.05
-	
-	min_evasion = 0
-	max_evasion = 0
-	evasion_default = 0
-	
-	min_speed = 0
-	max_speed = 8
-	speed_default = 6
-	
-	min_ftl_inhibitor = 0
-	max_ftl_inhibitor = 0
-	ftl_inhibitor_default = 0
-	
-	disabled_components = { }
-	
-	component_slot_type = torpedo_slot
-	component_slot_type = torpedo_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = strike_craft_slot
-	
-	has_any_component_template = yes
-	
-	class = shipclass_behemoth
+	is_valid = { always = no }
+	prerequisites = { "tech_behemoth_growth_stage_2" }
 }
 
-behemoth_02 = {
-	visual_size = 30
-	combat_size = 150
+# --- TIER 3: BEHEMOTH ANCESTRAL (Contraparte: Titán) ---
+# La colosal bestia empieza a ser una verdadera estación planetaria móvil
+behemoth_arkship_tier_3 = {
+	max_count = 2
+	is_space_station = no
+	is_ship = yes
+	combat_type = titan
 	
-	resources = {
-		category = ships
-		cost = { minerals = 0 }
-		upkeep = { food = 40 }
+	is_arkship = yes
+	custom_colony_class = pc_behemoth_arkship_t3 # Planeta interno masivo (Tamaño ~16)
+	
+	size_multiplier = 30
+	fleet_slot_size = 160 # Tamaño de nave base oficial Tier 3
+	
+	section_slots = { "mid" = { locator = "main_body" } }
+	num_slots = { weapon = 5 utility = 8 aux = 3 }
+	
+	ship_modifier = {
+		ship_hull_add = 15000
+		ship_armor_mult = 0.45
+		ship_shield_mult = -1.0
+		ship_weapon_damage_mult = 0.25
+		ship_armor_hardening_add = 0.15 # Endurecimiento orgánico de la 4.4
 	}
 	
-	build_block_radius = 2
-	max_districts = 15
-	
-	min_armor = 0
-	max_armor = 75000
-	armor_default = 60000
-	
-	min_hp = 0
-	max_hp = 400000
-	hp_default = 300000
-	
-	damage_taken_factor = 0.05
-	
-	min_evasion = 0
-	max_evasion = 0
-	evasion_default = 0
-	
-	min_speed = 0
-	max_speed = 8
-	speed_default = 6
-	
-	min_ftl_inhibitor = 0
-	max_ftl_inhibitor = 0
-	ftl_inhibitor_default = 0
-	
-	disabled_components = { }
-	
-	component_slot_type = torpedo_slot
-	component_slot_type = torpedo_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = strike_craft_slot
-	
-	has_any_component_template = yes
-	
-	class = shipclass_behemoth
+	is_valid = { always = no }
+	prerequisites = { "tech_behemoth_growth_stage_3" }
 }
 
-behemoth_03 = {
-	visual_size = 40
-	combat_size = 200
+# --- TIER 4: BEHEMOTH APOCALÍPTICO (Contraparte: Juggernaut / Coloso) ---
+# La fase máxima de maduración capaz de desovar nuevos huevos mediante habilidades
+behemoth_arkship_tier_4 = {
+	max_count = 1 # Único en su clase por imperio, el corazón de tu flota nómada
+	is_space_station = no
+	is_ship = yes
+	combat_type = juggernaut
 	
-	resources = {
-		category = ships
-		cost = { minerals = 0 }
-		upkeep = { food = 60 }
+	is_arkship = yes
+	custom_colony_class = pc_behemoth_arkship_t4 # El planeta biológico definitivo (Tamaño ~25)
+	
+	size_multiplier = 50
+	fleet_slot_size = 320 # Tamaño de nave base oficial Tier 4 definitivo
+	
+	section_slots = { "mid" = { locator = "main_body" } }
+	num_slots = { weapon = 8 utility = 16 aux = 4 } # Capacidad masiva de ranuras orgánicas
+	
+	ship_modifier = {
+		ship_hull_add = 40000
+		ship_armor_mult = 0.60
+		ship_shield_mult = -1.0
+		ship_weapon_damage_mult = 0.40
+		ship_armor_hardening_add = 0.30
+		ship_weapon_range_mult = 0.20 # Sus órganos ópticos ven a través del cosmos
 	}
 	
-	build_block_radius = 3
-	max_districts = 30
-	
-	min_armor = 0
-	max_armor = 100000
-	armor_default = 80000
-	
-	min_hp = 0
-	max_hp = 600000
-	hp_default = 450000
-	
-	damage_taken_factor = 0.05
-	
-	min_evasion = 0
-	max_evasion = 0
-	evasion_default = 0
-	
-	min_speed = 0
-	max_speed = 8
-	speed_default = 6
-	
-	min_ftl_inhibitor = 0
-	max_ftl_inhibitor = 0
-	ftl_inhibitor_default = 0
-	
-	disabled_components = { }
-	
-	component_slot_type = torpedo_slot
-	component_slot_type = torpedo_slot
-	component_slot_type = torpedo_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = strike_craft_slot
-	
-	has_any_component_template = yes
-	
-	class = shipclass_behemoth
-}
-
-behemoth_04 = {
-	visual_size = 50
-	combat_size = 300
-	
-	resources = {
-		category = ships
-		cost = { minerals = 0 }
-		upkeep = { food = 100 }
-	}
-	
-	build_block_radius = 3
-	max_districts = 40
-	
-	min_armor = 0
-	max_armor = 150000
-	armor_default = 120000
-	
-	min_hp = 0
-	max_hp = 1000000
-	hp_default = 750000
-	
-	damage_taken_factor = 0.05
-	
-	min_evasion = 0
-	max_evasion = 0
-	evasion_default = 0
-	
-	min_speed = 0
-	max_speed = 8
-	speed_default = 6
-	
-	min_ftl_inhibitor = 0
-	max_ftl_inhibitor = 0
-	ftl_inhibitor_default = 0
-	
-	disabled_components = { }
-	
-	component_slot_type = torpedo_slot
-	component_slot_type = torpedo_slot
-	component_slot_type = torpedo_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = medium_utility_slot
-	component_slot_type = strike_craft_slot
-	
-	has_any_component_template = yes
-	
-	class = shipclass_behemoth
+	is_valid = { always = no }
+	prerequisites = { "tech_behemoth_growth_stage_4" }
 }
