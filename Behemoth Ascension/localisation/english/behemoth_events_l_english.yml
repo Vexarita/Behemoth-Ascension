@@ -1,6 +1,0 @@
-﻿l_english:
- behemoth_nomad.1.name: "The Great Cellular Exodus"
- behemoth_nomad.1.desc: "Our old worlds keep absolute silence. By activating the link protocol, thousands of members of our civilization have voluntarily walked into the liquid assimilation lagoons, shedding their physical bodies."
- behemoth_nomad_transformation_tooltip: "§R!EVACUATION AND FLEET MUTATION WARNING!§!\n- §RAll your current colonies will be decolonized.§! Your citizens will become §HBiomass of Nature (§Iwilderness_biomass§!)§! at a rate of §H1% (0.01) per Pop§!.\n- §MAll your Behemoths will mutate into equivalent Biological Nomad Arks with adjusted district capabilities (6, 10, 15, 25).§!"
- TOOLTIP_BEHEMOTH_CAPITAL_LOCKED: "The Gestalt Consciousness is biologically irreplacably fused to the nervous systems of this Behemoth."
- behemoth_mind_fusion_opinion_vassal: "Mental Fusion Completed"

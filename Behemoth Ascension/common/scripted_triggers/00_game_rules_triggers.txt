@@ -1,7 +1,0 @@
-# common/scripted_triggers/00_game_rules_triggers.txt
-        can_move_capital = {
-        	custom_tooltip = "TOOLTIP_BEHEMOTH_CAPITAL_LOCKED"
-        	fail_text = "TOOLTIP_BEHEMOTH_CAPITAL_LOCKED"
-	        NOT = { has_country_flag = behemoth_capital_locked } 
-        }
-    

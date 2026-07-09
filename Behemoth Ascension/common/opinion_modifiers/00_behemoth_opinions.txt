@@ -1,6 +1,0 @@
-# common/opinion_modifiers/00_behemoth_opinions.txt
-        behemoth_mind_fusion_opinion_vassal = {
-	        opinion = 1000
-        	decay = no
-        }
-    
