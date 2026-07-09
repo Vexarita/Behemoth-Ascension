@@ -1,0 +1,61 @@
+# common/pop_jobs/03_behemoth_livestock_jobs.txt
+        behemoth_livestock_drone = {
+	        category = worker
+	        is_companion = no
+	
+	        possible = {
+		        is_automated_drone = no
+		        is_enslaved = yes
+		        has_trait = trait_symbiotic_organism
+	        }
+
+	        resources = {
+	        	category = planet_pop_jobs
+		        upkeep = {
+		        	trigger = { always = yes }
+		        	energy = 3
+			
+		        	modifier = {
+		        		factor = 1.5
+				        has_archetype = LITHOID
+			        }
+			        modifier = {
+				        factor = 1.25
+				        has_trait = trait_very_strong
+			        }
+			        modifier = {
+				        factor = 0.85
+				        has_trait = trait_weak
+			        }
+		        }
+		
+		        produces = {
+			        trigger = { always = yes }
+			        food = 14
+			        society_research = 8
+			        stability = 3
+			
+			        modifier = {
+				        factor = 1.5
+				        has_trait = trait_robust
+			        }
+			        modifier = {
+				        factor = 0.3
+			        	has_archetype = LITHOID
+			        }
+			        modifier = {
+        				factor = 1.20
+		        		has_trait = trait_rapid_breeders
+			        }
+        			modifier = {
+		        		factor = 1.5
+				        has_trait = trait_intelligent
+			        }
+		        }
+	        }
+
+	        weight = {
+	        	weight = 100
+	        }
+        }
+    

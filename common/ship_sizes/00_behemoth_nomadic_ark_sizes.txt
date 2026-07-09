@@ -1,0 +1,200 @@
+# Behemoth Nomadic Ark Ship Sizes for Stellaris 4.4.5
+# Organic mega-structures that serve as mobile habitats
+
+behemoth_01 = {
+	visual_size = 20
+	combat_size = 100
+	
+	resources = {
+		category = ships
+		cost = { minerals = 0 }	# Organic growth, no mineral cost
+		upkeep = { food = 25 }
+	}
+	
+	build_block_radius = 2
+	max_districts = 7
+	
+	min_armor = 0
+	max_armor = 50000
+	armor_default = 40000
+	
+	min_hp = 0
+	max_hp = 250000
+	hp_default = 200000
+	
+	damage_taken_factor = 0.05
+	
+	min_evasion = 0
+	max_evasion = 0
+	evasion_default = 0
+	
+	min_speed = 0
+	max_speed = 8
+	speed_default = 6
+	
+	min_ftl_inhibitor = 0
+	max_ftl_inhibitor = 0
+	ftl_inhibitor_default = 0
+	
+	disabled_components = { }
+	
+	component_slot_type = torpedo_slot
+	component_slot_type = torpedo_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = strike_craft_slot
+	
+	has_any_component_template = yes
+	
+	class = shipclass_behemoth
+}
+
+behemoth_02 = {
+	visual_size = 30
+	combat_size = 150
+	
+	resources = {
+		category = ships
+		cost = { minerals = 0 }
+		upkeep = { food = 40 }
+	}
+	
+	build_block_radius = 2
+	max_districts = 15
+	
+	min_armor = 0
+	max_armor = 75000
+	armor_default = 60000
+	
+	min_hp = 0
+	max_hp = 400000
+	hp_default = 300000
+	
+	damage_taken_factor = 0.05
+	
+	min_evasion = 0
+	max_evasion = 0
+	evasion_default = 0
+	
+	min_speed = 0
+	max_speed = 8
+	speed_default = 6
+	
+	min_ftl_inhibitor = 0
+	max_ftl_inhibitor = 0
+	ftl_inhibitor_default = 0
+	
+	disabled_components = { }
+	
+	component_slot_type = torpedo_slot
+	component_slot_type = torpedo_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = strike_craft_slot
+	
+	has_any_component_template = yes
+	
+	class = shipclass_behemoth
+}
+
+behemoth_03 = {
+	visual_size = 40
+	combat_size = 200
+	
+	resources = {
+		category = ships
+		cost = { minerals = 0 }
+		upkeep = { food = 60 }
+	}
+	
+	build_block_radius = 3
+	max_districts = 30
+	
+	min_armor = 0
+	max_armor = 100000
+	armor_default = 80000
+	
+	min_hp = 0
+	max_hp = 600000
+	hp_default = 450000
+	
+	damage_taken_factor = 0.05
+	
+	min_evasion = 0
+	max_evasion = 0
+	evasion_default = 0
+	
+	min_speed = 0
+	max_speed = 8
+	speed_default = 6
+	
+	min_ftl_inhibitor = 0
+	max_ftl_inhibitor = 0
+	ftl_inhibitor_default = 0
+	
+	disabled_components = { }
+	
+	component_slot_type = torpedo_slot
+	component_slot_type = torpedo_slot
+	component_slot_type = torpedo_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = strike_craft_slot
+	
+	has_any_component_template = yes
+	
+	class = shipclass_behemoth
+}
+
+behemoth_04 = {
+	visual_size = 50
+	combat_size = 300
+	
+	resources = {
+		category = ships
+		cost = { minerals = 0 }
+		upkeep = { food = 100 }
+	}
+	
+	build_block_radius = 3
+	max_districts = 40
+	
+	min_armor = 0
+	max_armor = 150000
+	armor_default = 120000
+	
+	min_hp = 0
+	max_hp = 1000000
+	hp_default = 750000
+	
+	damage_taken_factor = 0.05
+	
+	min_evasion = 0
+	max_evasion = 0
+	evasion_default = 0
+	
+	min_speed = 0
+	max_speed = 8
+	speed_default = 6
+	
+	min_ftl_inhibitor = 0
+	max_ftl_inhibitor = 0
+	ftl_inhibitor_default = 0
+	
+	disabled_components = { }
+	
+	component_slot_type = torpedo_slot
+	component_slot_type = torpedo_slot
+	component_slot_type = torpedo_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = medium_utility_slot
+	component_slot_type = strike_craft_slot
+	
+	has_any_component_template = yes
+	
+	class = shipclass_behemoth
+}

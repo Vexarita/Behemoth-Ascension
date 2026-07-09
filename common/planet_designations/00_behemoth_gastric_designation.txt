@@ -1,0 +1,28 @@
+# common/planet_designations/00_behemoth_gastric_designation.txt
+
+colony_type_behemoth_gastric = {
+	icon = 22 
+	potential = {
+		has_is_behemoth_organism_planet_flag = yes
+	}
+	
+	# Modificadores puramente planetarios y de eficiencia de la colonia
+	planet_modifier = {
+		building_behemoth_digestive_tract_t1_build_speed_mult = 0.33
+		building_behemoth_digestive_tract_t2_build_speed_mult = 0.33
+		building_behemoth_digestive_tract_t3_build_speed_mult = 0.33
+		building_behemoth_digestive_tract_t4_build_speed_mult = 0.33
+		building_behemoth_digestive_tract_t5_build_speed_mult = 0.33
+		
+		# Potenciador puro para los Lisocitos que trabajan en esta zona gástrica
+		job_behemoth_lysocyte_food_produces_mult = 0.20   
+	}
+
+	weight = {
+		weight = 15
+		modifier = {
+			factor = 3
+			has_district = district_behemoth_digestive_tract
+		}
+	}
+}

@@ -1,0 +1,32 @@
+# common/pop_strata/00_behemoth_strata.txt
+        stem_cell_strum = {
+	        key = stem_cell_strum
+	        parent = drone
+	
+	        selectable = {
+		        has_is_behemoth_organism_planet_flag = yes
+	        }
+
+	        demote_to = {
+		        drone
+	        }
+
+	        consumption_style = {
+		        none = yes
+	        }
+
+	        base_upkeep = {
+		        food = 1
+	        }
+
+	        modifier = {
+		        pop_housing_usage_mult = -0.50
+		        pop_amenities_usage_mult = -1.00
+		        planet_crime_mult = -1.00
+	        }
+
+	        weight = {
+		        weight = 1
+	        }
+        }
+    
