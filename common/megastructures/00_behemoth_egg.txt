@@ -1,0 +1,27 @@
+behemoth_egg_structure = {
+	entity = "behemoth_egg_structure_entity"
+	construction_blocks_others = no
+	
+	potential = {
+		has_ascension_perk = ap_behemoth_fury
+		is_nomadic_empire = yes
+	}
+	
+	# COSTES AJUSTADOS A LA CRISIS DE BIOGÉNESIS
+	# Sustituye minerales avanzados por un peaje masivo de Comida y Reservas Operacionales
+	build_cost = {
+		food = 15000                  # Consumo masivo de material biológico para clonar el ADN
+		operational_reserves = 800    # Energía de procesamiento logístico nómada
+		alloys = 500                  # Exoesqueleto de quitina mineralizada primaria
+	}
+	
+	build_time = 360 # Reducido ligeramente para emparejarse con el ritmo de Biogénesis
+	
+	on_visible_complete = {
+		custom_tooltip = "behemoth_egg_hatch_desc"
+		owner = {
+			country_event = { id = mod_behemoth.200 }
+		}
+		destroy_megastructure = this
+	}
+}

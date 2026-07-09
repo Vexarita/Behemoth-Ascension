@@ -8,30 +8,32 @@
 # --- TIER 1: BEHEMOTH JUVENIL (Contraparte: Crucero Pesado) ---
 # Desbloqueado en los niveles iniciales de la senda de Crisis.
 behemoth_arkship_tier_1 = {
-	max_count = 5 # Permite tener varios juveniles patrullando
 	is_space_station = no
 	is_ship = yes
 	combat_type = cruiser
 	
-	# Enlace de Arca Nómada
 	is_arkship = yes
-	custom_colony_class = pc_behemoth_arkship_t1 # Requiere su propia definición de planeta tamaño ~8
+	custom_colony_class = pc_behemoth_arkship_t1
 	
-	# Tamaños idénticos al Behemoth oficial del juego base
 	size_multiplier = 10
-	fleet_slot_size = 80 # Tamaño de nave base oficial Tier 1
+	fleet_slot_size = 80 
 	
 	section_slots = { "mid" = { locator = "main_body" } }
-	num_slots = { weapon = 2 utility = 4 aux = 1 }
-	
-	ship_modifier = {
-		ship_hull_add = 4000
-		ship_armor_mult = 0.15
-		ship_shield_mult = -1.0 # Penalización biológica: Sin escudos en el vacío
-		ship_speed_mult = 0.20  # Más ágil por ser joven
+	num_slots = {
+		weapon = 4        
+		utility = 6       
+		aux = 1
 	}
 	
-	# BLOQUEO DE ASTILLERO: Solo nacen por el Huevo o eventos de crecimiento
+	ship_modifier = {
+		ship_hull_add = 50000               # 50k de casco plano
+		ship_hull_mult = 0.60               # +60% de multiplicación interna (80k total)
+		
+		ship_armor_mult = 0.25               
+		ship_armor_hardening_add = 0.10      
+		ship_biomass_absorption_mult = 0.10  
+	}
+	
 	is_valid = { always = no }
 	prerequisites = { "tech_behemoth_fury_protocol" }
 }
@@ -39,61 +41,73 @@ behemoth_arkship_tier_1 = {
 # --- TIER 2: BEHEMOTH ADULTO (Contraparte: Acorazado) ---
 # Desbloqueado al avanzar en la Senda de Crisis (Tier de Crisis 3)
 behemoth_arkship_tier_2 = {
-	max_count = 3
 	is_space_station = no
 	is_ship = yes
 	combat_type = battleship
 	
 	is_arkship = yes
-	custom_colony_class = pc_behemoth_arkship_t2 # Planeta interno expandido (Tamaño ~12)
+	custom_colony_class = pc_behemoth_arkship_t2
 	
 	size_multiplier = 20
-	fleet_slot_size = 120 # Tamaño de nave base oficial Tier 2
+	fleet_slot_size = 120
 	
 	section_slots = { "mid" = { locator = "main_body" } }
-	num_slots = { weapon = 4 utility = 6 aux = 2 }
+	num_slots = {
+		weapon = 6
+		utility = 10
+		aux = 2
+	}
 	
 	ship_modifier = {
-		ship_hull_add = 8000
-		ship_armor_mult = 0.30
-		ship_shield_mult = -1.0
-		ship_weapon_damage_mult = 0.10
+		ship_hull_add = 120000              # 120k de casco plano
+		ship_hull_mult = 0.75               # +75% de multiplicación interna (210k total)
+		
+		ship_armor_mult = 0.50
+		ship_armor_hardening_add = 0.25
+		ship_weapon_damage_mult = 0.15
+		ship_armor_regenerate_add = 50      
 	}
 	
 	is_valid = { always = no }
 	prerequisites = { "tech_behemoth_growth_stage_2" }
 }
 
-# --- TIER 3: BEHEMOTH ANCESTRAL (Contraparte: Titán) ---
+# --- TIER 3: BEHEMOTH ANCIANO (Contraparte: Titán) ---
 # La colosal bestia empieza a ser una verdadera estación planetaria móvil
 behemoth_arkship_tier_3 = {
-	max_count = 2
 	is_space_station = no
 	is_ship = yes
 	combat_type = titan
 	
 	is_arkship = yes
-	custom_colony_class = pc_behemoth_arkship_t3 # Planeta interno masivo (Tamaño ~16)
+	custom_colony_class = pc_behemoth_arkship_t3
 	
 	size_multiplier = 30
-	fleet_slot_size = 160 # Tamaño de nave base oficial Tier 3
+	fleet_slot_size = 160
 	
 	section_slots = { "mid" = { locator = "main_body" } }
-	num_slots = { weapon = 5 utility = 8 aux = 3 }
+	num_slots = {
+		weapon = 8
+		utility = 14
+		aux = 3
+	}
 	
 	ship_modifier = {
-		ship_hull_add = 15000
-		ship_armor_mult = 0.45
-		ship_shield_mult = -1.0
-		ship_weapon_damage_mult = 0.25
-		ship_armor_hardening_add = 0.15 # Endurecimiento orgánico de la 4.4
+		ship_hull_add = 250000              # 250k de casco plano
+		ship_hull_mult = 0.80               # +80% de multiplicación interna (450k total)
+		
+		ship_armor_mult = 0.90
+		ship_armor_hardening_add = 0.40
+		ship_weapon_damage_mult = 0.30
+		ship_armor_regenerate_add = 150     
+		ship_fire_rate_mult = 0.10          
 	}
 	
 	is_valid = { always = no }
 	prerequisites = { "tech_behemoth_growth_stage_3" }
 }
 
-# --- TIER 4: BEHEMOTH APOCALÍPTICO (Contraparte: Juggernaut / Coloso) ---
+# --- TIER 4: BEHEMOTH MONARCA (Contraparte: Juggernaut / Coloso) ---
 # La fase máxima de maduración capaz de desovar nuevos huevos mediante habilidades
 behemoth_arkship_tier_4 = {
 	max_count = 1 # Único en su clase por imperio, el corazón de tu flota nómada
@@ -102,21 +116,27 @@ behemoth_arkship_tier_4 = {
 	combat_type = juggernaut
 	
 	is_arkship = yes
-	custom_colony_class = pc_behemoth_arkship_t4 # El planeta biológico definitivo (Tamaño ~25)
+	custom_colony_class = pc_behemoth_arkship_t4
 	
 	size_multiplier = 50
-	fleet_slot_size = 320 # Tamaño de nave base oficial Tier 4 definitivo
+	fleet_slot_size = 320 
 	
 	section_slots = { "mid" = { locator = "main_body" } }
-	num_slots = { weapon = 8 utility = 16 aux = 4 } # Capacidad masiva de ranuras orgánicas
+	num_slots = {
+		weapon = 12                         
+		utility = 24                        
+		aux = 4
+	}
 	
 	ship_modifier = {
-		ship_hull_add = 40000
-		ship_armor_mult = 0.60
-		ship_shield_mult = -1.0
-		ship_weapon_damage_mult = 0.40
-		ship_armor_hardening_add = 0.30
-		ship_weapon_range_mult = 0.20 # Sus órganos ópticos ven a través del cosmos
+		ship_hull_add = 500000              # 500k de casco plano
+		ship_hull_mult = 1.00               # +100% de multiplicación interna (1M total)
+		
+		ship_armor_mult = 1.50              
+		ship_armor_hardening_add = 0.60     
+		ship_weapon_damage_mult = 0.50
+		ship_armor_regenerate_add = 500     
+		ship_weapon_range_mult = 0.30       
 	}
 	
 	is_valid = { always = no }
